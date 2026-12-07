@@ -1,6 +1,8 @@
 # 🚀 Space Memory Card Game
 
-A classic card-matching game built with vanilla HTML, CSS, and JavaScript. Flip two cards at a time to find all the matching cosmic pairs!
+A classic card-matching game built with vanilla HTML, CSS, and JavaScript. Flip two cards at a time to find all the matching cosmic pairs
+
+**Demo link**: 
 
 *<img width="973" height="610" alt="Screenshot 2026-10-09 at 1 24 22 AM" src="https://github.com/user-attachments/assets/85c1b1b2-9853-4201-8d89-718fdec99fc3" />)* 
 *(Note: Update the image link above with your own screenshot if you have one!)*
